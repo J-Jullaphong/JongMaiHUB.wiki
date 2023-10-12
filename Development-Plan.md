@@ -17,18 +17,36 @@ Retrospective will be held on Saturday. A summary of retrospectives with a plan 
 | | Initialize a React application for front-end development. |
 | | Create base components with React. |
 | | Write tests for base components. |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
+| 3 | Implement other needed React components for UI. |
+| | Connect React and Django. |
+| 4 | Implement Authentication with OAuth and LINE. |
+| | Write tests for authentication. |
+| | Improve UI of the web application. |
+| 5 | Implement LINE integration. |
+| | (Optional) Implement Google Maps integration. |
+| | (Optional) Implement a User Credibility system. |
+| 6 | Review code and overall web application. |
+| | Deploy the web application. |
 
 
 ## Milestones
 
 | Iteration | Milestones |
+| :-: | -- |
+| 1 | Has a GitHub Repository with a detailed Wiki. |
+| | Django models are implemented. |
+| 2 | The web application can be launched with base components. |
+| | Passing Tests for base components. |
+| | The web application is foolproof and free of critical errors. |
+| 3 | The web application is objectively functional. |
+| | All core features are implemented and working as intended. |
+| 4 | OAuth and LINE Authentication are implemented. |
+| | User interface is user-friendly and appropriately decorated. |
+| 5 | The web application is integrated with the LINE application. |
+| | (Optional) The web application can connect to Google Maps. |
+| | (Optional) The web application has the credit of the user. |
+| 6 | The web application deployed successfully. |
+
 
 ## Technology and Tools
 
