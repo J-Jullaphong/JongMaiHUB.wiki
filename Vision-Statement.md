@@ -10,7 +10,7 @@ For those who want to reserve services, JongMaiHub is a Service Reservation Web 
 JongMaiHUB requires data from service providers and customers. The service providers will provide us with their services and customer account data that will be added by signing up users. The service providers can create service venues and services. The users can create accounts to use our web application.
 
 ## Alternative Products and Solutions
-There are other web-based applications for Reservations and surveys. Four such products are:
+There are other web-based applications for Reservations. Four such products are:
 
 - [booking](https://www.booking.com) - Hotel booking web application.
 
