@@ -54,6 +54,7 @@ Retrospective will be held on Saturday. A summary of retrospectives with a plan 
 - `Django REST` - Back-end Framework.
 - `Javascript` - Programming language to implement Front-end. 
 - `React` - Front-end Framework.
+- `Firebase` - Front-end Authentication and Database.
 - `GitHub` - Source code repository, Issue Tracking, and Automated Testing.
 - `GitHub Wiki` - Project Documents.
 - `GitHub Project` - Backlog, Task Planning, and Task boards for each iteration.
