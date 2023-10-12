@@ -12,7 +12,7 @@ JongMaiHUB requires data from service providers and customers. The service provi
 ## Alternative Products and Solutions
 There are other web-based applications for Reservations. Four such products are:
 
-- [booking](https://www.booking.com) - Hotel booking web application.
+- [booking.com](https://www.booking.com) - Hotel booking web application.
 
 - [matchday](https://matchday.co.th) - Sports stadium booking.
 
@@ -20,10 +20,10 @@ There are other web-based applications for Reservations. Four such products are:
 
 - [HDmall](https://hdmall.co.th) - Health and beauty service center.
 
-booking, matchday and KU Library Rservation shared the same purpose of JongMaiHUB but those applications
+booking, matchday and KU Library Reservation shared the same purpose as JongMaiHUB but those applications
 only for specific services.
 
-HDmall has similar functions but different purpose, because HDmall focuses on selling courses but JongMaiHUB focuses on making appointments.
+HDmall has similar functions but different purposes because HDmall focuses on selling courses but JongMaiHUB focuses on making appointments.
 
 
 ## Main Features
