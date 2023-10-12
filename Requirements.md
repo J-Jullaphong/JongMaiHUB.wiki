@@ -4,3 +4,5 @@
 4. Users can rate services after they use that service.
 5. Service Providers can manage their service reservations, for example, cancel customers’ reservations.
 6. Users can interact with JongMaiHUB via LINE.
+7. (Optional) Users can view the location of each service.
+8. (Optional) Users will have their credibility that determines how they can book services.
