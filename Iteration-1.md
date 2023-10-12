@@ -1,5 +1,5 @@
 ## Goal
-Initialize and create GitHub Repository. Create Wiki with detailed information about Development plan, Requirements and Vision Statement.
+Initialize and create GitHub Repository. Create Wiki with detailed information about Development plan, Requirements and Vision Statement. Create software models and domain models and implement them with django models.
 
 ## Milestone
 1. Has a GitHub Repository with a detailed Wiki.
