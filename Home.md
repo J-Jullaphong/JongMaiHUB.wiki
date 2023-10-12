@@ -1,4 +1,4 @@
-# JongMaiHUB wiki
+## JongMaiHUB
 
 JongMaiHUB is an online service reservation web application. It provides a platform where customers can easily make appointments for various services. It also allows service providers to create service venues and add their services alongside their staff. 
 
