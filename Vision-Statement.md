@@ -20,7 +20,7 @@ There are other web-based applications for Reservations. Four such products are:
 
 - [HDmall](https://hdmall.co.th) - Health and beauty service center.
 
-booking, matchday and KU Library Reservation shared the same purpose as JongMaiHUB but those applications
+booking.com, matchday and KU Library Reservation shared the same purpose as JongMaiHUB but those applications
 only for specific services.
 
 HDmall has similar functions but different purposes because HDmall focuses on selling courses but JongMaiHUB focuses on making appointments.
