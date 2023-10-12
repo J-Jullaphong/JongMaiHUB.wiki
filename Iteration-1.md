@@ -1,8 +1,5 @@
 ## Goal
-placeholder
-
-## Features
-1. placeholder
+Initialize and create GitHub Repository. Create Wiki with detailed information about Development plan, Requirements and Vision Statement.
 
 ## Milestone
 1. Has a GitHub Repository with a detailed Wiki.
