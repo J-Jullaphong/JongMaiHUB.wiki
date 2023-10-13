@@ -3,7 +3,7 @@ JongMaiHUB is inspired by our personal experience. There are many times that ser
 
 
 ## Vision
-For those who want to reserve services, JongMaiHub is a Service Reservation Web Application that allows users to make appointments for various services with their preferred specialists and Service Providers who want to have an online reservation system.
+For those who want to reserve services, JongMaiHub is a service reservation web application that allows users to make appointments for various services with their preferred specialists and service providers who want to have an online reservation system.
 
 
 ## Additional Detail
