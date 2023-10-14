@@ -12,8 +12,8 @@ Retrospective will be held on Saturday. A summary of retrospectives with a plan 
 | 1 | Create a Repository on GitHub. |
 | | Create GitHub Wiki and GitHub project. |
 | | Create a domain model for our web application. |
-| | Implement Django models. |
-| 2 | Implement Serializers with Django REST. |
+| 2 | Implement Django models. |
+| | Implement Serializers with Django REST. |
 | | Initialize a React application for front-end development. |
 | | Create base components with React. |
 | | Write tests for base components. |
@@ -34,8 +34,8 @@ Retrospective will be held on Saturday. A summary of retrospectives with a plan 
 | Iteration | Milestones |
 | :-: | -- |
 | 1 | Has a GitHub Repository with a detailed Wiki. |
-| | Django models are implemented. |
-| 2 | The web application can be launched with base components. |
+| 2 | Django models are implemented. |
+| | The web application can be launched with base components. |
 | | Passing Tests for base components. |
 | | The web application is foolproof and free of critical errors. |
 | 3 | The web application is objectively functional. |
