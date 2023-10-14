@@ -1,5 +1,5 @@
 ## Goal
-The goal of this iteration is to initialize and create GitHub Repository, create Wiki with detailed information about Vision Statement, Requirements and Development plan.
+The goal of this iteration is to initialize and create GitHub Repository, create Wiki with detailed information about Vision Statement, Requirements and Development plan, and lastly create a domain model for our application.
 
 ## Milestone
 1. Has a GitHub Repository with a detailed Wiki.
