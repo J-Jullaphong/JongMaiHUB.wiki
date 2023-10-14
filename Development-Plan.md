@@ -34,6 +34,7 @@ Retrospective will be held on Saturday. A summary of retrospectives with a plan 
 | Iteration | Milestones |
 | :-: | -- |
 | 1 | Has a GitHub Repository with a detailed Wiki. |
+| | A domain model is created.
 | 2 | Django models are implemented. |
 | | The web application can be launched with base components. |
 | | Passing Tests for base components. |
