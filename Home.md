@@ -10,10 +10,10 @@ JongMaiHUB is an online service reservation web application. It provides a platf
 
 ## Iteration Plans
 
-* [[Iteration 1]] and [Iteration 1 Task Board](https://github.com/users/J-Jullaphong/projects/3/views/1)
-* [[Iteration 2]] and [Iteration 2 Task Board](https://github.com/users/J-Jullaphong/projects/3/views/2)
-* [[Iteration 3]] and [Iteration 3 Task Board](https://github.com/users/J-Jullaphong/projects/3/views/3)
-* [[Iteration 4]] and [Iteration 4 Task Board](https://github.com/users/J-Jullaphong/projects/3/views/4)
-* [[Iteration 5]] and [Iteration 5 Task Board](https://github.com/users/J-Jullaphong/projects/3/views/5)
-* [[Iteration 6]] and [Iteration 6 Task Board](https://github.com/users/J-Jullaphong/projects/3/views/6)
+* [[Iteration 1 Plan]] and [Iteration 1 Task Board](https://github.com/users/J-Jullaphong/projects/3/views/1)
+* [[Iteration 2 Plan]] and [Iteration 2 Task Board](https://github.com/users/J-Jullaphong/projects/3/views/2)
+* [[Iteration 3 Plan]] and [Iteration 3 Task Board](https://github.com/users/J-Jullaphong/projects/3/views/3)
+* [[Iteration 4 Plan]] and [Iteration 4 Task Board](https://github.com/users/J-Jullaphong/projects/3/views/4)
+* [[Iteration 5 Plan]] and [Iteration 5 Task Board](https://github.com/users/J-Jullaphong/projects/3/views/5)
+* [[Iteration 6 Plan]] and [Iteration 6 Task Board](https://github.com/users/J-Jullaphong/projects/3/views/6)
 
