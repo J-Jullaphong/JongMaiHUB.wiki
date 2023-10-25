@@ -1,5 +1,5 @@
 ## Goal
-The goal of this iteration is to make our web application objectively functional. Users should be able to use the web-app features as intended.
+The goal of this iteration is to make our web application objectively functional. Users should be able to use the web-app features as intended. 
 
 ## Milestone
 1. The web application is objectively functional.
