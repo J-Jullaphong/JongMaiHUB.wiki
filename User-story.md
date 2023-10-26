@@ -45,7 +45,7 @@
 ## As a Staff
 |           |                                                                                                                            |
 | --------- | -------------------------------------------------------------------------------------------------------------------------- |
-| I want to | see my schedule (appointments) for a selected day,week or month, along with information about the customer.                |
+| I want to | see my schedule (appointments) for a selected day,week or month, along with information about <br>the customer.                |
 | So that   | I know what times customers come to use the service.                                                                       |
 | I want to | see details of each appointment on my schedule.                                                                            |
 | So that   | I can prepare any materials needed, know my customer's wants, and greet him/her by name.                                   |
