@@ -40,15 +40,15 @@
 | I want to | specify or change the available times for the entire service venue or for an individual staff member<br>(such as when a staff member is sick or requests time off).                                                                                              |
 | So that   | potential customers know what times the service venue is open and when the staff are available.                            |
 | I want to | send a message to all customers via LINE.                                                                                  |
-| So that   | I can quickly notify all customers of important or useful events, such as changes in service venue <br> schedule, traffic problems, or promotions.                                                                                                                 |
+| So that   | I can quickly notify all customers of important or useful events, such as changes in service venue <br> schedule, traffic          problems, or promotions.|
 
 ## As a Staff
-|           |                                                                                                        |
-| --------- | ------------------------------------------------------------------------------------------------------ |
-| I want to | see my schedule (appointments) for a selected day,week or month, along with information about the customer. |
-| So that   | I know what times customers come to use the service. |
-| I want to | see details of each appointment on my schedule. |
-| So that   | I can prepare any materials needed, know my customer's wants, and greet him/her by name. |
+|           |                                                                                                                            |
+| --------- | -------------------------------------------------------------------------------------------------------------------------- |
+| I want to | see my schedule (appointments) for a selected day,week or month, along with information about the customer.                |
+| So that   | I know what times customers come to use the service.                                                                       |
+| I want to | see details of each appointment on my schedule.                                                                            |
+| So that   | I can prepare any materials needed, know my customer's wants, and greet him/her by name.                                   |
 
 
 
