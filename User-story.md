@@ -9,7 +9,7 @@
 | So that   | I can get a sense of how popular the staff is and choose an available time to make an appointment.                         |
 | I want to | make an appointment for staff, and receive an acknowledgement that the appointment is recorded.                            |
 | So that   | I can have an appointment on a date and time I prefer.                                                                     |
-| I want to | see the location of the service venue and directions how to get there via car, public transport, or other, and the time required. |
+| I want to | see the location of the service venue and directions how to get there via car, public transport, or other, and the time <br> required. |
 | So that   | I know how to get to the service venue and how much travel time to allow.                                                  |
 | I want to | be able to contact the service venue by telephone or LINE voice call.                                                      |
 | So that   | I can ask questions, interact with them, and change/cancel an appointment.                                                 |
