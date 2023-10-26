@@ -30,17 +30,17 @@
 |           |                                                                                                                            |
 | --------- | -------------------------------------------------------------------------------------------------------------------------- |
 | I want to | view all appointments for a chosen day, week or month.| 
-| So that   | I know how many customers to expect, the staff's schedules, and what times are available for walk-in or call-in customers.|
-| I want to | view all appointments for a given day or staff, along with the customer's name and contact details.|
-| So that   | I can contact each customer to confirm an appointment or notify the customer(s) of any changes in schedule.|
+| So that   | I know how many customers to expect, the staff's schedules, and what times are available <br>for walk-in or call-in customers.|
+| I want to | view all appointments for a given day or staff, along with the customer's name and contact<br> details.|
+| So that   | I can contact each customer to confirm an appointment or notify the customer(s) of any<br> changes in schedule.|
 | I want to | change or delete an appointment.|
-| So that   | I can respond to customer requests, or indicate available time in the event a customer misses him/her appointment.|
+| So that   | I can respond to customer requests, or indicate available time in the event a customer misses<br> him/her appointment.|
 | I want to | add an appointment to the staff's schedules when we serve a walk-in customer.|
 | So that   | everyone knows that the staff is not available at the time allotted to the walk-in customer.|
-| I want to | specify or change the available times for the entire service venue or for an individual staff member(such as when a staff <br>member is sick or requests time off).|
+| I want to | specify or change the available times for the entire service venue or for an individual staff<br> member(such as when a staff <br>member is sick or requests time off).|
 | So that   | potential customers know what times the service venue is open and when the staff are available.|
 | I want to | send a message to all customers via LINE.|
-| So that   | I can quickly notify all customers of important or useful events, such as changes in service venue schedule, traffic         problems, or promotions.|
+| So that   | I can quickly notify all customers of important or useful events, such as changes in service venue<br> schedule, traffic         problems, or promotions.|
 
 ## As a Staff
 |           |                                                                                                                            |
