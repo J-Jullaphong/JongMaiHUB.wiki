@@ -14,4 +14,16 @@
 | So that  | I can ask questions, interact with them, and change/cancel an appointment. |
 
 
+| As a Customer |   |
+| --- | --- |
+| I want to | view and modify any appointments that I have made. |
+| So that  | I know my appointment time(s) and can change or cancel an appointment if necessary. |
+| I want to | receive a confirmation after I make an appointment. |
+| So that  | I know the service venue is aware of my appointment. |
+| I want to | receive a reminder of an upcoming appointment. |
+| So that  | I remember the appointment and don't worry about forgetting it. |
+| I want to | rate the staff after using the service. |
+| So that  | I can give feedback to other customers. |
+
+
 
