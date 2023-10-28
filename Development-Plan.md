@@ -18,8 +18,10 @@ Retrospective will be held on Saturday. A summary of retrospectives with a plan 
 | | Create base components with React. |
 | | Write tests for base components. |
 | 3 | Implement other needed React components for UI. |
+| | Implement most of the core features. |
 | | Connect React and Django. |
-| 4 | Integrate Authentication with LINE. |
+| 4 | Continue on prior development of to complete all features. |
+| | Integrate Authentication with LINE. |
 | | Write tests for authentication. |
 | | Improve the UI of the web application. |
 | 5 | Implement LINE integration. |
@@ -39,9 +41,10 @@ Retrospective will be held on Saturday. A summary of retrospectives with a plan 
 | | The web application can be launched with base components. |
 | | Passing Tests for base components. |
 | | The web application is foolproof and free of critical errors. |
-| 3 | The web application is objectively functional. |
-| | All core features are implemented and working as intended. |
+| 3 | The web application is mostly objectively functional. |
+| | Core features are implemented and working as intended. |
 | 4 | OAuth is integrated with LINE. |
+| | The web application is fully objectively functional. |
 | | User interface is user-friendly and appropriately decorated. |
 | 5 | The web application is integrated with the LINE application. |
 | | (Optional) The web application can connect to Google Maps. |
