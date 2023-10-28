@@ -9,3 +9,36 @@ Attendees: Jullaphong, Yasatsawin, Pichayanon, Sukprachoke
 
 ### What to improve?
 - Adjust the work content to fit within an appropriate time frame in the next iterations.
+
+#
+
+## Iteration 2 (21 Oct 2023)
+Attendees: Jullaphong, Yasatsawin, Pichayanon, Sukprachoke
+
+### What went right?
+- We completed all the requirements.
+- The web application interface looks nice and clean.
+
+### What went wrong?
+- Work distribution was not balanced.
+- The work portions leaned too heavily toward Jullaphong and Pichayanon.
+
+### What to improve?
+- We need to dedicate more time to consider work distribution in the next iterations.
+- We should assign some tasks to Yasatsawin and Sukprachoke to reduce the workload on Jullaphong and Pichayanon.
+
+#
+
+## Iteration 3 (28 Oct 2023)
+Attendees: Jullaphong, Yasatsawin, Pichayanon, Sukprachoke
+
+### What went right?
+- We completed most of the requirements.
+- We have improved the distribution of work among our team members.
+
+### What went wrong?
+- We've overloaded this iteration with too much work.
+
+### What to improve?
+- We should distribute work more effectively in future iterations.
+- We moved some of the work to next iteration.
