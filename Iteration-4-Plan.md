@@ -1,5 +1,5 @@
 ## Goal
-The goal of this iteration is to make our web application fully objectively functional, and also user could be authenticated via LINE. Users should be able to use our web-app to make a reservation to a service with the ability of choosing their favorite staff and their preferred time period.
+The goal of this iteration is to ensure that our web application is objectively functional, and also enable users to authenticate via LINE. Users should be able to use our web app to make a reservation for a service, with the ability to choose their favorite staff and their preferred time period.
 
 ## Milestone
 1. The web application is fully objectively functional.
