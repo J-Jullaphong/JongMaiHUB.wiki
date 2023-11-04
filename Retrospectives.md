@@ -42,3 +42,18 @@ Attendees: Jullaphong, Yasatsawin, Pichayanon, Sukprachoke
 ### What to improve?
 - We should distribute work more effectively in future iterations.
 - We moved some of the work to next iteration.
+
+#
+
+## Iteration 4 (04 Nov 2023)
+Attendees: Jullaphong, Yasatsawin, Pichayanon, Sukprachoke
+
+### What went right?
+- We completed the work that had overflowed from the previous iteration.
+- We completed all the requirements for this week.
+
+### What went wrong?
+- We encounter an excessive amount of minor bugs, more than we'd like.
+
+### What to improve?
+- We will have a more thorough code review, before and after, writing and implementing changes.
