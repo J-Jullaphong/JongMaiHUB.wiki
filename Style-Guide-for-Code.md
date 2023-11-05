@@ -31,6 +31,7 @@ def my_function(param1, param2):  # Good
 - Method definitions inside a class are surrounded by a single blank line.
 - Extra blank lines may be used to separate groups of related functions.
 ```python
+# Before Correction
 def function1():
     pass
 
@@ -43,6 +44,27 @@ class MyClass:
     def method1(self):
         pass
     # Bad - this line should not exist
+
+    def method2(self):
+        pass
+
+
+def function3():
+    pass
+
+# After Correction
+def function1():
+    pass
+
+
+def function2():
+    pass
+
+
+class MyClass:
+
+    def method1(self):
+        pass
 
     def method2(self):
         pass
