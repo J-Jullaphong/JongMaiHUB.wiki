@@ -57,3 +57,21 @@ Attendees: Jullaphong, Yasatsawin, Pichayanon, Sukprachoke
 
 ### What to improve?
 - We will have a more thorough code review, before and after, writing and implementing changes.
+
+#
+
+## Iteration 5 (11 Nov 2023)
+Attendees: Jullaphong, Yasatsawin, Pichayanon, Sukprachoke
+
+### What went right?
+- We completed all the requirements for this week.
+- We review more code more often, so minor bugs weren't a trouble.
+- No major bugs were encountered during the week.
+
+### What went wrong?
+- This week was notably light, and fortunately, nothing significant went wrong. 
+- But if anything, it highlights the unbalanced distribution of works throughout the iterations. (Previously mentioned in Iteration 3)
+
+### What to improve?
+- Due to the lightweight nature of this week, an improvement would be maintaining the smooth flow of our works.
+- Each members would reflect on the planning phase, learn from it, and improve in our future projects.
