@@ -75,3 +75,22 @@ Attendees: Jullaphong, Yasatsawin, Pichayanon, Sukprachoke
 ### What to improve?
 - Due to the lightweight nature of this week, an improvement would be maintaining the smooth flow of our works.
 - Each members would reflect on the planning phase, learn from it, and improve in our future projects.
+
+#
+
+## Iteration 6 (18 Nov 2023)
+Attendees: Jullaphong, Yasatsawin, Pichayanon, Sukprachoke
+
+### What went right?
+- We have successfully deployed our web application.
+- We have reformatted our code to improve cleanliness and readability .
+- We have implemented the feedbacks we received from our demonstration.
+
+### What went wrong?
+- The time period was manageable, but we found it a bit uncomfortable to work with.
+- The planning was good for this iteration, but our execution has some flaws.
+- Mainly due to team members having other tasks that needed attention.
+
+### What to improve?
+- We will focus on improving time management without pushing ourselves too hard.
+- Conduct a careful review to identify and fix the flaws in our execution.
