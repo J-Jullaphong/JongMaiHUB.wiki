@@ -3,17 +3,17 @@
 
 ## Explanation
 
-```Service``` : Represents
+```Service``` : Represents the service provider with their information.
 
-```ServiceProvider``` : Represent 
+```ServiceProvider``` : Represents the service for reservations.
 
-```Staff``` : Represents 
+```Staff``` : Represents the staffs give services to customer.
 
-```Customer```: Represent 
+```Customer```: Represents the customers, containing basic information.
 
-```Appointment``` : Represent 
+```Appointment``` : Represents the action which customers perform to make a service reservation.
 
-```Rating``` : Represent 
+```Rating``` : Represents the rating of the services, it shows the satisfaction of the customer.
 
 
 
