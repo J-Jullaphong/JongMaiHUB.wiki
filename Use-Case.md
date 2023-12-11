@@ -99,5 +99,5 @@
 
 ***
 
-# Use Case Diagram for Service Reservation
-<img width="515" alt="Use Case Diagram for Service Reservation" src="https://github.com/J-Jullaphong/JongMaiHUB/assets/115008962/eac341c3-f3a7-41ea-9df8-d29f44142007">
+# Use Case Diagram
+<img width="515" alt="Use Case Diagram" src="https://github.com/J-Jullaphong/JongMaiHUB/assets/115008962/eac341c3-f3a7-41ea-9df8-d29f44142007">
