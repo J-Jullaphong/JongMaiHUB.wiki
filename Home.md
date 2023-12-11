@@ -6,8 +6,9 @@ JongMaiHUB is an online service reservation web application. It provides a platf
 
 * [Project Proposal](https://docs.google.com/document/d/1V3JwmFpGBad2LZMR06q8nJmxRM8PIEIM9gAlKVU6NYE/edit#heading=h.vkq3s4w01uy9)
 * [[Vision Statement]]
-* [[User story]]
+* [[User Story]]
 * [[Requirements]]
+* [[Use Case]]
 * [[Development Plan]]
 * [[Domain Model]]
 * [[Class Diagram]]
