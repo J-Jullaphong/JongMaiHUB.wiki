@@ -100,4 +100,4 @@
 ***
 
 # Use Case Diagram
-<img width="515" alt="Use Case Diagram" src="https://github.com/J-Jullaphong/JongMaiHUB/assets/115008962/eac341c3-f3a7-41ea-9df8-d29f44142007">
+<img width="525" alt="Use Case Diagram" src="https://github.com/J-Jullaphong/JongMaiHUB/assets/115008962/5ce3eb98-5f28-4ee3-9b63-1f7ca2f75f38">
