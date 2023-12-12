@@ -11,7 +11,7 @@
 ![JMH_Browsing_System_Backend](https://github.com/J-Jullaphong/JongMaiHUB/assets/114503839/9c51bd0d-35c9-4213-847c-1ef010f3921b)
 
 # Rating System
-![JMH_Rating_System](https://github.com/J-Jullaphong/JongMaiHUB/assets/115055014/51c38881-b19e-45df-87af-3f4e763ca583)
+![JMH_Rating_System](https://github.com/J-Jullaphong/JongMaiHUB/assets/114503839/52dc2dd6-0e03-437f-a6de-cef0c0f6c552)
 
 # Rating System (Backend)
-![JMH_Rating_System_Backend](https://github.com/J-Jullaphong/JongMaiHUB/assets/114503839/742aa4fd-9698-4451-b7dd-78628d8be114)
+![JMH_Rating_System_Backend](https://github.com/J-Jullaphong/JongMaiHUB/assets/114503839/590757cb-2acf-43bb-9727-8fd17a30518b)
